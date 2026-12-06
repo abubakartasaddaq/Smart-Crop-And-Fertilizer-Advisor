@@ -1,0 +1,7 @@
+101 SonaUrea FFC 1 4400
+102 EngroUrea Engro 1 4500
+103 FatimaUrea Fatima 1 4350
+201 ZarkhezDAP Engro 2 11800
+202 FFCDAP FFC 2 11500
+301 SOPPotash Fatima 3 8000
+302 MOPPotash Engro 3 7200

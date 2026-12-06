@@ -1,0 +1,6 @@
+1 Wheat R 100 50 50 2
+2 Rice K 100 50 50 3
+3 Cotton K 150 75 50 3
+4 Sugarcane B 200 100 50 3
+5 Maize B 150 100 50 2
+6 Cotton B 1000 500 500 3
